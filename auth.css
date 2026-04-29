@@ -1,0 +1,56 @@
+/* AUTH PAGES (Login & Signup) */
+html, body { height: 100%; width: 100%; }
+
+.auth-container {
+    width: 410px; max-width: calc(100% - 36px);
+    margin: 76px auto 56px; background: var(--card-bg);
+    padding: 28px; border-radius: 16px;
+    border: 1px solid var(--border-soft); box-shadow: var(--shadow);
+    transition: background 0.3s;
+}
+
+.auth-brand { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.auth-logo  { width: 52px; height: 52px; border-radius: 10px; object-fit: cover; }
+.auth-brand h1 { margin: 0; color: var(--accent); font-size: 21px; }
+.auth-sub      { margin: 0; color: var(--text-muted); font-size: 13px; }
+
+.auth-error {
+    background: var(--msg-err-bg); color: var(--msg-err-text);
+    padding: 9px 12px; border-radius: 8px; margin-bottom: 12px; font-size: 14px;
+}
+
+.auth-container form { display: flex; flex-direction: column; gap: 11px; }
+
+.auth-container .form-group label {
+    font-weight: 600; color: var(--text); margin-bottom: 5px; display: block; font-size: 13px;
+}
+
+.auth-container input[type="text"],
+.auth-container input[type="email"],
+.auth-container input[type="password"],
+.auth-container textarea {
+    width: 100%; padding: 11px 13px; border-radius: 8px;
+    border: 1.5px solid var(--border); background: var(--input-bg);
+    color: var(--text); font-size: 14px;
+    transition: background 0.3s, border-color 0.25s, color 0.3s;
+}
+.auth-container input[type="text"]:focus,
+.auth-container input[type="email"]:focus,
+.auth-container input[type="password"]:focus { outline: none; border-color: var(--accent-pale); }
+
+.auth-container input[type="checkbox"] { width: auto; padding: 0; accent-color: var(--accent); cursor: pointer; }
+
+.remember-me-group {
+    display: flex; align-items: center; gap: 9px;
+    margin: 10px 0; padding: 11px; background: var(--card-bg-alt);
+    border: 1.5px solid var(--border); border-radius: 8px; transition: background 0.3s;
+}
+.remember-me-group label { margin: 0; font-size: 13px; font-weight: 500; color: var(--accent); cursor: pointer; user-select: none; }
+
+.auth-footer { text-align: center; margin-top: 14px; color: var(--text-muted); font-size: 14px; }
+.auth-footer a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.auth-footer a:hover { text-decoration: underline; }
+
+@media (max-width: 480px) {
+    .auth-container { padding: 18px; margin: 10px 10px 50px; }
+}
